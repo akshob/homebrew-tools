@@ -1,8 +1,8 @@
 class DotfilesInit < Formula
   desc "Initialize shell startup files"
   homepage "https://github.com/akshob/dotfiles"
-  url "https://github.com/akshob/dotfiles/archive/refs/tags/v1.4.1.tar.gz"
-  sha256 "e37c34ddc272df7168d15e39bfca29614e9ddcb8fc8087b9d8ccccd415cb7735"
+  url "https://github.com/akshob/dotfiles/archive/refs/tags/v1.4.2.tar.gz"
+  sha256 "28d1d44b9e7b5cda20ba8294a08694a68cb06e744b863c0bdc30bd4e3504ac39"
   license "MIT"
 
   livecheck do
